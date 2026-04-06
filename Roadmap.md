@@ -1,6 +1,6 @@
 # Roadmap
 
-Sextant v1 is live with core functionality: LinkedIn sign-in, three-category posting, Claude engagement, feed display, and voting. The following capabilities are planned for future releases.
+Sextant v1 is live with core functionality: access-gated LinkedIn sign-in, three-category posting, Claude engagement, feed display, and voting. The following capabilities are planned for future releases.
 
 ---
 
@@ -10,7 +10,7 @@ Aggregate view for leadership: category distribution, trending concerns, engagem
 
 ## Employee Verification
 
-Restrict participation to verified employees via LinkedIn company matching or CSV whitelist upload. Ensures the conversation stays internal.
+Access is already gated — new users must request access with a verified email and LinkedIn profile, then be approved by an admin. Future work: LinkedIn company matching or CSV whitelist upload to streamline bulk onboarding for a specific organization.
 
 ## Department Tagging
 

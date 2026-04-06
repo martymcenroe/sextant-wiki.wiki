@@ -25,7 +25,7 @@ Every post is read and responded to by Claude, Anthropic's AI. This isn't a chat
 
 ## How It Works
 
-Employees sign in with LinkedIn, pick a category, and write. Claude lightly polishes grammar (without changing their voice) and responds with 2-4 sentences of genuine engagement. Posts appear in a shared feed. Others can upvote or downvote.
+Access is controlled. New users request access by verifying their email and LinkedIn profile. Once approved by an administrator, they sign in with LinkedIn, pick a category, and write. Claude lightly polishes grammar (without changing their voice) and responds with 2-4 sentences of genuine engagement. Posts appear in a shared feed. Others can upvote or downvote.
 
 That's it. No training required. No change management workshop. People know how to share opinions — Sextant just gives them a place to do it.
 

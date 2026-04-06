@@ -1,6 +1,18 @@
 # Getting Started
 
+## Request Access
+
+Sextant is invite-only. To get started:
+
+1. Visit **[voices.sextant.ceo](https://voices.sextant.ceo)**
+2. Click **"Request Access"**
+3. Fill in your first name, last name, email, and LinkedIn profile URL
+4. Enter the 6-digit verification code sent to your email (expires in 10 minutes)
+5. Your request is submitted for admin review — you'll be notified when approved
+
 ## Sign In
+
+Once your access has been approved:
 
 1. Visit **[voices.sextant.ceo](https://voices.sextant.ceo)**
 2. Click **"Sign in with LinkedIn"**
